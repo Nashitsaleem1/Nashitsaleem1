@@ -39,6 +39,17 @@ Currently pursuing a **Master's in Artificial Intelligence at Gebze Technical Un
 
 ---
 
+## 🚀 Featured Projects
+
+| Project | What it does | Built with |
+|---|---|---|
+| [**LiveKit-Agent (Ava)**](https://github.com/Nashitsaleem1/LiveKit-Agent) | Real-time voice AI agent that reads a morning business brief, answers from a knowledge base and calls live tools | Python, LiveKit Agents |
+| [**TomStereo**](https://github.com/Nashitsaleem1/TomStereo) | Code for a greenhouse tomato stereo time-lapse dataset: calibration, model outputs and figures | Python, PyTorch, OpenCV |
+| [**stereo-fruit-labeller**](https://github.com/Nashitsaleem1/stereo-fruit-labeller) | Web tool for labelling fruit on stereo image pairs, with labeller agreement checks and COCO export | Flask, SQLite, JavaScript |
+| [**post-card-automation**](https://github.com/Nashitsaleem1/post-card-automation) | Platform for creating, scheduling and tracking physical mail campaigns ([demo](https://physical-mail-automation.netlify.app/)) | FastAPI, JavaScript |
+
+---
+
 ## 🔨 Projects & Highlights
 
 ### 1. AI Model for Quranic Text and Audio Recognition & Synchronization
@@ -75,7 +86,11 @@ Published at the **2024 4th International Conference on Digital Futures and Tran
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nashitsaleem1&theme=dark&include_all_commits=true&count_private=true)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Nashitsaleem1&theme=dark&layout=compact)
-![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=Nashitsaleem1&theme=dark)
+![GitHub Streak](https://streak-stats.demolab.com/?user=Nashitsaleem1&theme=dark)
+
+### 📅 Contribution Graph
+
+[![Contribution graph](https://ghchart.rshah.org/Nashitsaleem1)](https://github.com/Nashitsaleem1)
 
 ---
 
@@ -90,4 +105,4 @@ Published at the **2024 4th International Conference on Digital Futures and Tran
 
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/nashitsaleem)
 
-![Profile Views](https://visitcount.itsvg.in/api?id=Nashitsaleem1&icon=0&color=0)
+![Profile Views](https://komarev.com/ghpvc/?username=Nashitsaleem1)
