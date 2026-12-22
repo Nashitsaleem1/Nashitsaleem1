@@ -50,28 +50,44 @@ Currently pursuing a **Master's in Artificial Intelligence at Gebze Technical Un
 
 ---
 
-## 🔨 Projects & Highlights
+## 👁️ Computer Vision & Deep Learning
 
-### 1. AI Model for Quranic Text and Audio Recognition & Synchronization
-*Tools:* Python, Deep Learning
-*What it does:* Automatically synchronizes Quranic text with recitation audio.
-*Outcome:* Reduced manual editing time from **5 hours to 5 minutes**.
-[View on GitHub](https://github.com/Nashitsaleem1/FYP-AI-Model-for-Recognition-and-Synchronization-of-Quranic-Text-with-Audio)
+| Project | What it does | Result |
+|---|---|---|
+| [**Tomato sizing with stereo vision**](https://nashitsaleem1.github.io/dl-cv/tomato-sizing/) | Measures fruit without touching it, using two low-cost USB cameras | 2.3 mm diameter error vs caliper |
+| [**Water-stress sensing from RGB**](https://nashitsaleem1.github.io/dl-cv/crop-health-ai/) | Estimates leaf temperature from an ordinary camera, with thermal images used only as the teacher | 0.764 °C error vs 1.143 °C floor on unseen plants |
+| [**CCTV analytics**](https://nashitsaleem1.github.io/dl-cv/cctv-analytics/) | YOLO11 and ByteTrack over RTSP camera streams | Runs on the client's own GPUs |
+| [**Drone orthomosaic pipeline**](https://nashitsaleem1.github.io/dl-cv/drone-orthomosaic/) | Matches overlapping drone photos using epipolar geometry | One top-down map, saved to S3 |
+| [**Building damage detection**](https://nashitsaleem1.github.io/dl-cv/building-damage-detection/) | Outlines roof, hail, water, crack and fire damage in inspection photos | Interactive demo |
+| [**Real-time game vision**](https://nashitsaleem1.github.io/dl-cv/game-vision-bot/) | Reads the screen in real time with OpenCV | 95% accuracy detecting cursor and objects |
+| [**Portrait QR codes**](https://nashitsaleem1.github.io/dl-cv/portrait-qr-code/) | Removes portrait backgrounds and places faces inside QR codes | 98% scan success |
+| [**Quranic speech and video sync**](https://nashitsaleem1.github.io/dl-cv/speech-video-sync/) | Recognises recited verses, aligns the text and generates the video ([code](https://github.com/Nashitsaleem1/Automation-of-Quranic-Content-Creation-by-Leveraging-Speech-Recognition)) | Editing cut from about 5 hours to 5 minutes |
 
-### 2. AI-Based Knee Osteoarthritis Grading & Exercise Management
-*Tools:* Python, Deep Learning
-*What it does:* Classifies knee osteoarthritis severity and recommends exercise plans.
-*Outcome:* A tool for users to monitor and improve their joint health.
+Also: **knee osteoarthritis grading** with exercise recommendations (Python, deep learning) and **melanoma detection** in skin images (MATLAB).
 
-### 3. Twitter Sentiment Scraper
-*Tools:* Python, Tweepy / Snscrape
-*What it does:* Collected **30,000+ tweets** for brand sentiment analysis.
-*Outcome:* A dataset for brand perception analysis.
+[See all case studies](https://nashitsaleem1.github.io/dl-cv/)
 
-### 4. Melanoma Detection System
-*Tools:* MATLAB, Digital Image Processing
-*What it does:* Detects melanoma regions in skin images.
-*Outcome:* Supports early skin cancer detection.
+## ⚙️ Automation, AI Agents & Web
+
+| Project | What it does | Built with |
+|---|---|---|
+| [**N8N AI Agent**](https://nashitsaleem1.github.io/projects/n8n.html) | Answers telecom customer questions, checks live service status and escalates to human agents | n8n, OpenAI |
+| [**Zapier AI Assistant**](https://nashitsaleem1.github.io/projects/zapier.html) | Triggers context-aware replies and actions from incoming data | Zapier, OpenAI |
+| [**Clinic Forms Automation**](https://nashitsaleem1.github.io/projects/clinic.html) | Processes patient forms and books appointments | Python, Playwright |
+| [**Gmail Automation**](https://nashitsaleem1.github.io/projects/gmail.html) | Classifies incoming email and sends the matching reply | Google Apps Script |
+| [**AI Video Creation**](https://nashitsaleem1.github.io/projects/video.html) | Generates videos from rows of content | Make, Airtable |
+| [**DXF Files Automation**](https://nashitsaleem1.github.io/projects/dxf.html) | Generates CAD drawings for structural engineers | Python, ezdxf |
+| [**Structural Design Automation**](https://nashitsaleem1.github.io/projects/structured-design.html) | Creates AutoCAD building drawings from design parameters | Python, Pandas, ezdxf |
+| [**Twitter Sentiment Scraper**](https://nashitsaleem1.github.io/projects/twitter.html) | Collected 30,000+ tweets for brand sentiment analysis | Python, Tweepy, Snscrape |
+| [**TikTok Affiliate Messaging Bot**](https://nashitsaleem1.github.io/projects/tiktok.html) | Sends affiliate invitations to creators and tracks replies | Playwright, Puppeteer |
+| [**Game Automation**](https://nashitsaleem1.github.io/projects/game.html) | Handles in-game missions and resource collection | Python, ADB, OpenCV |
+| [**Albarakah Enterprises E-Commerce**](https://nashitsaleem1.github.io/projects/albarakah-enterprises-ecommerce.html) | Responsive storefront with catalog and ordering flow | Web |
+| [**Shopify Product Combinations**](https://nashitsaleem1.github.io/projects/shopify.html) | Builds and updates product variants in bulk | Shopify |
+| [**WordPress Automation**](https://nashitsaleem1.github.io/projects/wordpress.html) | Updates provider profiles from Google Sheets | Apps Script, WordPress |
+| [**Excel Result Cards**](https://nashitsaleem1.github.io/projects/excel.html) | Generates school report cards with charts | Excel, VBA |
+| [**Excel Voucher Generation**](https://nashitsaleem1.github.io/projects/voucher.html) | Creates payment vouchers and exports them to PDF | Excel, VBA |
+
+[See the full portfolio](https://nashitsaleem1.github.io/#projects)
 
 ---
 
